@@ -1,0 +1,9 @@
+Mac Preferences.
+
+```
+{
+  "debug" : true,
+  "storage-driver" : "aufs",
+  "experimental" : false
+}
+```
